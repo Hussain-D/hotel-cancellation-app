@@ -1,0 +1,1 @@
+{"model": "Random Forest (trained on real data)", "Accuracy": 0.7575, "Precision": 0.5419, "Recall": 0.7636, "F1": 0.6339, "ROC_AUC": 0.8444}
